@@ -6,7 +6,7 @@ set(DMOD_AUTHOR_NAME        "Patryk Kubiak")
 
 # Stack size for the module (should be integer) - dmdns keeps every message,
 # address list and string on the heap, so the usual 1024 is enough.
-set(DMOD_STACK_SIZE         1024)
+set(DMOD_STACK_SIZE         4096)
 
 # Priority for the thread of the module (should be integer)
 set(DMOD_PRIORITY           0)
